@@ -1,7 +1,7 @@
 /* Configurações gerais da página */
 body {
 font-family: Arial, sans-serif;
-background-color: #f2f2f2;
+background-color: #dbeafe;
 margin: 0;
 }
 /* Cabeçalho */
@@ -27,10 +27,6 @@ border-radius: 8px;
 h2 {
 color: #12345a;
 }
-None
-None
-None
-None
 /* Rodapé */
 footer {
 background-color: #12345a;

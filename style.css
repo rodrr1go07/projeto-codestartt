@@ -23,6 +23,10 @@ padding: 20px;
 margin-bottom: 15px;
 border-radius: 8px;
 }
+/* Seção de contato */
+.contato {
+text-align: center;
+}
 /* Títulos */
 h2 {
 color: #12345a;
